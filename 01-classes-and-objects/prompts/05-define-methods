@@ -1,0 +1,1 @@
+Modify the Python program by defining a method named display_info(self) in the Insect class that displays the names and values of all the insect's data attributes using the print() function. Include comments explaining the code. Do not add any additional methods or functionality.
