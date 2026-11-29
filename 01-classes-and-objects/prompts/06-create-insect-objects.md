@@ -1,0 +1,1 @@
+Modify the Python program by creating two instances of the Insect class inside the main() function: a Housefly assigned to a variable named fly and a Grasshopper assigned to a variable named grasshopper. Provide appropriate values for their data attributes. Include comments explaining the code. Do not add any additional functionality.
