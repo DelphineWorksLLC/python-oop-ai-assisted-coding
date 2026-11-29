@@ -1,0 +1,1 @@
+Modify the Python program by defining a main() function that creates an instance of the Insect class. Call the main() function under the if __name__ == "__main__": guard. Include comments explaining the code. Do not add any additional code.
