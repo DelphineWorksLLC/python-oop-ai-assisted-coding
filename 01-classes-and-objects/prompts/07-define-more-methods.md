@@ -1,0 +1,3 @@
+Modify the Python program by defining a method named eat(self) in the Insect class that simulates the insect eating by displaying its name followed by "is eating." Include comments explaining the code. Do not add any additional methods or functionality.
+
+Modify the Python program by defining a method named move(self, distance) in the Insect class that increases the distance_traveled data attribute by the specified distance in centimeters. If the distance is negative, display an error message and leave the attribute unchanged. Include comments explaining the code. Do not add any additional methods or functionality.
