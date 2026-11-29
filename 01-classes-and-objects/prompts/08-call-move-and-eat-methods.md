@@ -1,0 +1,1 @@
+Modify the Python program by calling fly.move(10.0) to move the fly 10 centimeters and grasshopper.eat() to simulate the grasshopper eating. Call the display_info() method on both objects to display their updated data attributes. Perform these actions inside the main() function. Include comments explaining the code. Do not add any additional functionality.
