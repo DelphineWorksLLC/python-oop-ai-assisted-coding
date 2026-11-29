@@ -1,0 +1,1 @@
+Modify the Python program by replacing the pass statement with an __init__(self) method that prints the message "This is the Insect constructor speaking!". Do not define any data attributes. Include comments explaining the code. Do not add any additional code.
