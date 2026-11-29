@@ -1,0 +1,1 @@
+Create a beginner-friendly Python program that defines an empty class named Insect. Use the pass statement as a placeholder. Include comments explaining the code. Do not add any attributes, methods, or additional code.
